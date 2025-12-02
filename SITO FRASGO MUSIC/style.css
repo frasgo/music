@@ -1,0 +1,99 @@
+/* Stile base del corpo della pagina */
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Helvetica e fallback */
+    background-color: #f4f4f9; /* Sfondo chiaro per contrasto */
+}
+
+/* Stile della barra di navigazione (Header) */
+.navbar {
+    display: flex; /* Abilita flexbox per allineare gli elementi */
+    justify-content: center; /* Spazia gli elementi: pulsanti sx, scritta centrale, pulsanti dx */
+    align-items: center; /* Allinea verticalmente gli elementi al centro */
+    background-color: #ffffff; /* Sfondo bianco della barra */
+    padding: 20px 40px; /* Spazio interno verticale e orizzontale */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombra leggera per effetto moderno */
+}
+
+/* Stile della scritta centrale fissa */
+.brand-text {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700; /* Grassetto per risaltare */
+    color: #333333; /* Colore scuro */
+    text-transform: uppercase;
+    letter-spacing: 0px;
+}
+
+/* Stile dei contenitori dei link a sinistra e a destra */
+.nav-links {
+    display: flex;
+    /* Imposta una larghezza per mantenere la simmetria. 
+       Questa larghezza sarà bilanciata con la scritta centrale da 'justify-content: space-between' sull'elemento .navbar */
+    width: 300px; /* Esempio di larghezza bilanciata */
+}
+
+/* Stile specifico per i link a destra (allinea a destra nel suo contenitore) */
+.nav-links.right {
+    justify-content: flex-end;
+}
+
+/* Stile dei singoli pulsanti (link) */
+.nav-item {
+    text-decoration: none; /* Rimuove la sottolineatura */
+    color: #555555; /* Colore del testo */
+    font-size: 16px;
+    font-weight: 500;
+    padding: 0 20px; /* Spazio tra i pulsanti e dalla scritta centrale */
+    transition: transform 0.3s ease-out, color 0.3s ease; /* Transizione per l'animazione */
+    cursor: pointer;
+}
+
+/* Animazione al passaggio del cursore (Hover Effect) */
+.nav-item:hover {
+    /* Ingrandisce il testo del 20% */
+    transform: scale(1.2); 
+    color: #000000; /* Cambia colore per evidenziare */
+}
+.mia-immagine {
+    position: relative;
+padding: 0px 0px;
+align-items: center;
+    max-width: 100% ;
+    height: auto ;
+    display: block;
+
+}
+
+.testo {
+font-size: 30px;
+    font-weight: 700; /* Grassetto per risaltare */
+    color: #333333; /* Colore scuro */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: absolute;
+    bottom: 0; 
+    left: 50%;
+    transform: translateX(-50%); /* Centra l'elemento orizzontalmente */
+    width: 90%; 
+    padding: 300px ;
+    box-sizing: border-box; /* Assicura che padding rimanga all'interno della larghezza */
+    color: white;
+    text-align: center;
+    border-radius: 20px 20px;
+}
+.testo2 {
+font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    position: absolute;
+    bottom: 0; 
+    left: 50%;
+    transform: translateX(-50%); /* Centra l'elemento orizzontalmente */
+    width: 90%; 
+    padding: 230px ;
+    color: white;
+    text-align: center;
+}
